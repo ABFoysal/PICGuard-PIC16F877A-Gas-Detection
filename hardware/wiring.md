@@ -1,6 +1,6 @@
 # Assembly guide
 
-Use the pin table and bill of materials in the [main README](../README.md). The mapping is for the pictured simulation, not a verified trace of the physical breadboard.
+Use the pin table and bill of materials in the [parts and pin reference](../docs/reference.md). The mapping is for the pictured simulation, not a verified trace of the physical breadboard.
 
 1. With power disconnected, place the DIP-40 PIC across the breadboard center gap. Identify pin 1 by the notch/dot; count counterclockwise viewed from above.
 2. Connect both VDD and VSS pairs. Add a 100 nF bypass capacitor close to each pair. Verify rail continuity and polarity.
